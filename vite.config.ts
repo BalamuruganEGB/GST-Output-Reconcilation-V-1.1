@@ -39,6 +39,15 @@ export default defineConfig(() => {
       hmr: process.env.DISABLE_HMR !== 'true',
       // Disable file watching when DISABLE_HMR is true to save CPU during agent edits.
       watch: process.env.DISABLE_HMR === 'true' ? null : {},
+      export default defineConfig(() => {
+  return {
+    base: '/GST-Output-Reconcilation-V-1.1/',
+    plugins: [
+      // ... keep your existing plugins
+    ],
+    // ... keep the rest of your config
+  };
+});
     },
   };
 });
