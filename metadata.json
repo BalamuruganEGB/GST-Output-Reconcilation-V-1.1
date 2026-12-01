@@ -1,0 +1,6 @@
+{
+  "name": "GST Output Reconciliation Workbench",
+  "description": "Senior CA GST Output Reconciliation workbench for Zoho Books Invoices, Credit Notes, and multi-sheet Consolidated GSTR-1 workbooks with live formula-linked Excel working papers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
